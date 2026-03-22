@@ -1,0 +1,14 @@
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\bin\Debug\net10.0\Atividade_prática_1.exe
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\bin\Debug\net10.0\Atividade_prática_1.deps.json
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\bin\Debug\net10.0\Atividade_prática_1.runtimeconfig.json
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\bin\Debug\net10.0\Atividade_prática_1.dll
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\bin\Debug\net10.0\Atividade_prática_1.pdb
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.AssemblyInfoInputs.cache
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.AssemblyInfo.cs
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.csproj.CoreCompileInputs.cache
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.dll
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\refint\Atividade_prática_1.dll
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.pdb
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\Atividade_prática_1.genruntimeconfig.cache
+C:\Users\Eduardo\source\repos\Atividade_prática_1\Atividade_prática_1\obj\Debug\net10.0\ref\Atividade_prática_1.dll
